@@ -1,0 +1,71 @@
+# ByteZero - commit history (from the sandbox git repo)
+
+- `c4f5550` (2026-12-18): 13a8e139-042f-4b88-83b3-a362ac8009f6
+- `0409241` (2026-12-18): act XL: workspace Build feed + harness watchdog + glm-5.4 efforts + publish-poison fix
+- `d0ef1b5` (2026-12-17): harness act XL: the skill-layer build-flow fix — AUTO-DECIDE process skills (brainstorming/writing-plans/executing-plans v2 + contract-outranking using-superpowers, force-synced at boot via apiroute-skills), managed-block-safe agents-md endpoint (the E2E personalization roundtrip used to wipe the whole AGENTS.md contract mid-run — live sessions ran with no contract until next boot), ALWAYS-PUBLISH web-build contract (live acceptance now ends with a public /space/ URL), boot disk guard (npm/pip/xdg caches redirected to the scratch dir after a rootfs-filling npm create vite ENOSPC-killed a live build; boot-time reclaim; boot-state writes now merge), diag managedSkills + disk facts, E2E 102 checks (live green), REST-driven shoe acceptance 10/10
+- `14c03d5` (2026-12-17): harness act XXXIX: the build flow fix — decide-don't-ask + todo-first + self-review behavior contract (AGENTS.md managed block + ask_user tool hardening patch, sandbox-degrade anchor fixed for the tab-indented vendor), agent-driven workspace focus pump (apiroute-workspace MCP: workspace_open pops the z.ai panel with live preview, workspace_publish deploys to /space/<slug>/ and pins the public URL, workspace_list), /api/workspace/focus route, dock auto-open with pending-focus retry, diag never-500 guard, 4-surface MCP stdio probe, 99-check E2E (live green)
+- `431631b` (2026-12-16): harness act XXXVIII-b: /api/workspace/fetch defaults to the default workspace root (parity with net_code_fetch); live npm-tarball path verified on the deployment
+- `580dc6b` (2026-12-16): harness act XXXVIII: workspace MERGED into the open side bar (z.ai panel: Preview|Code|Files + Deploy inside the right dock, guide entry, padding 20, retired the overlapping preview overlay) + internet downloads (apiroute-net MCP: ClawHub skill search/trending/install + net_code_fetch GitHub/npm/URL into workspaces; /api/workspace/fetch REST twin) + 97-check E2E
+- `b182b6d` (2026-12-16): harness act XXXVII: permanent-429 defense (global cooldown + adaptive spacing + 9-attempt ladder + patient client), workspace panel 20px inset + chat width reservation, AI access facts in diag (full-access default + auto-review bundle) + 6 new E2E checks
+- `fb9f99f` (2026-12-16): harness act XXXVI: workspace panel docks RIGHT (z.ai layout) + no Made-in-Z.ai watermark on any project
+- `969f0d5` (2026-12-15): fe2b0e0c-e11b-4a43-bbc4-a1df5d3bdeac
+- `5dbf40a` (2026-12-15): harness act XXXV: settings phone==PC two-pane grid, v4 gateway alias, agent teamwork default-on, z.ai-style left workspace panel (preview/code/deploy/space)
+- `b9e4219` (2026-12-15): harness act XXXIV-b: diag gains the provider import chain (live guard for the Gemini fix)
+- `64574e6` (2026-12-15): harness act XXXIV: ship @google/genai + @anthropic-ai SDKs in the vendor tree (live Gemini attempt died on ERR_MODULE_NOT_FOUND)
+- `35faaca` (2026-12-15): act XXXIII: user-owned providers, API full access, phone drawer, capability defaults
+- `40f6535` (2026-12-15): e5961018-346d-484b-9588-9c46a15d108c
+- `eafea20` (2026-12-15): chats act XXXII: real web_search (gateway z.ai search + apiroute-websearch seam provider), md2pdf PDF helper + pdf-report skill, default-model un-stale, vendor-blob survival guard
+- `36ec0e7` (2026-12-14): a83f71ea-df8a-421d-9380-4a78f8b9820f
+- `d0dd333` (2026-12-14): models act XXXI fixup: keyed slot contract (options.key) + harness restart endpoint
+- `291121d` (2026-12-14): models act XXXI: real z.ai catalog (glm-5.3 / glm-5.3-flash / glm-4), real connection probe, 429-resilient gateway
+- `b215e04` (2026-12-14): harness act XXX fixups II: seed the workspace registry in dsh's native per-record layout
+- `cf437d2` (2026-12-14): harness act XXX hotfix: chrome download streams to disk + statfs disk guard (>=700MB) + partial-extract cleanup
+- `250e066` (2026-12-14): harness act XXX: sandbox-degrade + web_fetch main-content + chrome engine in the secondary browser
+- `9202c57` (2026-12-14): 6e102419-b24c-463e-97a2-97314bfed8a0
+- `84772aa` (2026-12-14): watermark act XXIX: hide the platform 'Made in Z.ai' badge on the harness page + mobile settings nav truly vertical
+- `f355f91` (2026-12-13): b4412e41-4bf7-4bb4-8537-4aef313aa9d6
+- `14c0009` (2026-12-13): marketplace act XXVI: exact ZCode settings data plane — 18 bundled official plugins (40 real skills from zai-org/ZCode apps/zcode-cli packages), tombstoned uninstall/reinstall, 3-dot menu beside every toggle, plugin commands/hooks rows, ZCode brand (logo/wordmark/title)
+- `80160b1` (2026-12-13): 94691814-ec63-4465-9852-4243fb51e67d
+- `819b892` (2026-12-13): marketplace act XXV fixups II: exact ZCode nav (3 groups, hidden apiroute rows), segment-scoped store groups, explicit detail Uninstall, marketplace seed + vendor-drop guard
+- `9f78aa2` (2026-12-13): 66a08047-9ec3-4f29-bae3-7bf9ddceec1f
+- `d3a1568` (2026-12-13): marketplace act XXV fixups: Project Management group + act25 store selectors in e2e
+- `b61c2f3` (2026-12-13): ff68b19d-3eed-4cec-a1e4-b0b8c4fb8706
+- `d4da8b8` (2026-12-13): harness act XXV: blender-session fix — sandbox default, scratch env, runtime note; vendor parts restored
+- `6a166d7` (2026-12-13): marketplace act XXIV: plugins-panel frame fix
+- `7c58d0a` (2026-12-13): marketplace act XXIV: E2E hardening for reconnect churn
+- `de3128a` (2026-12-13): marketplace act XXIV fixups: author-object rendering + ws heartbeat revert + e2e hardening
+- `b98be5e` (2026-12-13): marketplace act XXIV: the native ZCode Discover UI + real agent access
+- `fd1811c` (2026-12-12): 9debb020-1461-4835-b4e7-391758f2a557
+- `36d23e4` (2026-12-12): marketplace act XXIII: the OFFICIAL ZCode plugin store (zai-org/ZCode)
+- `bbfdfd8` (2026-12-12): e2e: PROBE_BASE support for live zcode-settings verification + nav dump helper
+- `ad8e2cc` (2026-12-12): act XXII verification pass: vendor parts restored, tree normalized (deploy prep)
+- `283d723` (2026-12-12): ZCode settings merge (zerobyte act XXII): the zai-org/ZCode settings sidebar in the harness
+- `bb2863f` (2026-12-12): live verification scripts for act XXI (card uniformity, install/uninstall roundtrip, more-list check)
+- `196f436` (2026-12-12): plugin cards act XXI: uniform summary cards, install/uninstall feature, liveshare+forge shipped
+- `bd1e4ac` (2026-12-11): post-deploy cleanup: probe removal, hooks.json reset, live verification scripts (zerobyte act XX)
+- `388ac2b` (2026-12-11): remove stray upload test artifact
+- `35e92b3` (2026-12-11): zcode integration pack: features audit section, workspace panel, hooks engine, memory MCP (zerobyte act XX)
+- `a9b5502` (2026-12-11): ea310ebb-9394-4ef7-9f49-66fc67f59fa2
+- `c683aab` (2026-12-11): harness browser: self-healing obscura binary (zerobyte act XIX)
+- `747dcf1` (2026-12-11): deploy v13: ENOSPC fix — obscura streams straight into tar (--occurrence=1, no blob, no worker); vendor tarball restored (dsh-node-modules.tar.br.part-00); live site verified: obscura ready, Web browser card in Built-in plugin settings
+- `f5d4923` (2026-12-11): deploy: exclude obscura-bin/obscura-storage from bundle+stage (25MB per-file limit; binaries download at boot), stage verified live
+- `4ddb065` (2026-12-11): harness browser: verified e2e (headless agent fetched live UUID via browser_open), Web browser card confirmed in Built-in plugin settings; headless profile zai route; robust UI automation tooling
+- `3f503a7` (2026-12-10): apiroute: zerobyte act XVII — the harness AI browses the web natively
+- `90944ad` (2026-12-10): 0c22f2d3-6e19-4a7f-bd79-923376a13696
+- `700faf6` (2026-12-10): harness web-browser access: obscura MCP server + agent skill (act XVI)
+- `1480d32` (2026-12-10): 4ee9a6f1-6e5a-40fb-9f32-e2e3eb55631b
+- `61f20a5` (2026-12-10): bf189af9-29b1-4d06-8e22-31a2c3703572
+- `0c239bc` (2026-12-10): d4aa5c86-298e-44cf-ad73-b31017b346c1
+- `e3bbcc9` (2026-12-10): f0f7e859-fa19-4481-a6f7-52ccd3a9b0d7
+- `2de3d8f` (2026-12-10): apiroute: zerobyte act XV — the API section in settings (keys + base URL + quickstart)
+- `59ae071` (2026-12-10): apiroute: zerobyte act XIV — kill the gate screen, uninstall the junk
+- `7860e15` (2026-12-07): 771d685c-3050-4f6c-b82f-ec5114a39123
+- `44f8d5a` (2026-12-07): apiroute: zerobyte act XIII — restore dsh vendor parts, drop skills, suppress the Made-in-Z.ai badge
+- `ee7e66b` (2026-12-04): apiroute: zerobyte act XII — cloud prisma chain + diag gateway/fs probes
+- `6004d89` (2026-12-04): apiroute: zerobyte act XI — every plugin dsh boots must import (vendor + ports + guards)
+- `526b9d2` (2026-12-04): 05b3e6df-3ab5-4ad9-8d7c-53aa0bb8834b
+- `0e2e443` (2026-12-04): apiroute: sim hardening — version-agnostic node assertions + deployed-tree plugin import audit
+- `54f4aa3` (2026-12-04): apiroute: zerobyte act X — restore the dsh node_modules vendor shard lost to the recycle auto-commit
+- `f60830c` (2026-12-04): 420333fe-e59b-429b-8eb5-bc7801349c29
+- `d2bf236` (2026-12-03): 03ff8e4f-fc8c-44bf-a284-7f463203f175
+- `6a1b690` (2026-12-03): apiroute: zerobyte act IX — live harness diagnostics (agent-preset/invalid: tool-web never started)
