@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # Restore the full ByteZero project tree from the snapshot/ bundles.
 # Usage: ./restore.sh [target-dir]   (default: .)
-# core bundle = 98 first-party files + full manifest (always present)
-# rest bundle = src/ + scripts/ + plugins (342 files)
+# core bundle = 68 first-party files + full manifest (always present)
+# rest bundle = src/ + scripts/ + plugins (361 files)
 set -euo pipefail
 TARGET="${1:-.}"
-CORE_SHA="1f04dcb79dd2d794100fb51a05dea23d11a2b4149d0e308b66b5509b339290ea"
-REST_SHA="e40ca597c45e6ff0661e22c2ee23ff15ad29c94e5cd1df5ec1c5589255e9ca6b"
+CORE_SHA="1991b813638c42078ca08405be0ed7a46b4073d8e441ce4b21672fc98f35f0bf"
+REST_SHA="003f6a67b8218d47579505e3d4ac74d0926485788d6ac30fba5124bd3247ecae"
 
 cd "$(dirname "$0")"
 restore() { # <name> <sha>
